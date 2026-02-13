@@ -16,13 +16,17 @@ class HomeScreen extends StatelessWidget {
           CustomButton(
             text: AppStrings.gold,
             color: AppColors.goldColor,
-            onPressed: () {},
+            onPressed: () {
+              Navigator.pushNamed(context, '/goldScreen');
+            },
           ),
           const SizedBox(height: 20),
           CustomButton(
             text: AppStrings.silver,
             color: AppColors.sliverColor,
-            onPressed: () {},
+            onPressed: () {
+              Navigator.pushNamed(context, '/silverScreen');
+            },
           ),
         ],
       ),

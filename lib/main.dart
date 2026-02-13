@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:goldy/core/networking/dio_helper.dart';
 import 'package:goldy/core/routing/app_router.dart';
 import 'package:goldy/core/routing/app_routes.dart';
 
-void main() {
-  runApp(MyApp());
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await DioHelper.init();
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
